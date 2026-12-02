@@ -237,7 +237,7 @@ function render() {
   surprises.forEach((item, i) => {
     const day = i + 1;
     const isOpen = opened.has(day);
-    const canOpen = PREVIEW_MODE || day === today || isOpen;
+    const canOpen = PREVIEW_MODE || day <= today;
     const b = document.createElement("button");
     b.className = "door" + (isOpen ? " opened" : "") + (canOpen ? "" : " locked");
     b.disabled = !canOpen;
