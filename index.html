@@ -390,7 +390,6 @@ document.getElementById("modal").addEventListener("click", e => { if (e.target.i
    9. MARK SURPRISE AS DISCOVERED
 ===================================== */
 document.getElementById("markDone").addEventListener("click", () => {
-  if (!PREVIEW_MODE && activeDay !== getToday()) { close(); return; }
   opened.add(activeDay);
   localStorage.setItem("christmasOpened", JSON.stringify([...opened]));
   render();
